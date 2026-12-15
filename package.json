@@ -1,0 +1,15 @@
+{
+  "name": "electronics-repair-shop",
+  "version": "1.0.0",
+  "description": "Electronics Repair Shop \u2014 Customers, devices and repairs",
+  "author": "Aariz Rafi",
+  "license": "UNLICENSED",
+  "private": true,
+  "main": "server.js",
+  "scripts": {
+    "start": "node server.js"
+  },
+  "engines": {
+    "node": ">=22.5"
+  }
+}
